@@ -202,3 +202,10 @@ Registrar aquí cada semana el escenario concreto usado en la FAQ, para no repet
 - ¿Puede un interim manager liderar la transformación operativa de una planta mientras gestiona en paralelo el proceso de búsqueda del director permanente que ocupará su posición al final del mandato?
 
 | 2026-11-23 | Fabricación de equipos de refrigeración industrial | Empresa familiar segunda generación (75 M€) | Exigencia de cliente alemán de certificación Industria 4.0 en 9 meses como condición de continuidad del contrato | Transformación industrial / dirección de operaciones |
+
+## 2026-11-30 — Interim Manager para la Expansión en Francia: el Ejecutivo que tu Empresa Necesita al Otro Lado de los Pirineos
+- Una empresa española de tecnología de eficiencia energética para edificios industriales —soluciones de climatización y automatización B2B, 20 millones de euros de facturación, 55 empleados— cierra un contrato piloto con un grupo de distribución industrial francés. El cliente exige tener un interlocutor ejecutivo con base en Francia en un plazo de cuatro meses. La empresa no tiene presencia en el país, no cuenta con un directivo bilingüe en su equipo y el presupuesto no justifica un Country Manager a tiempo completo. ¿Cómo se articula una misión de interim management en ese contexto?
+- ¿Cómo se establece la autoridad del interim manager en Francia cuando la empresa española quiere mantener el control de las decisiones estratégicas desde la sede?
+- ¿Puede el interim manager en Francia también actuar como primer director de la filial mientras la empresa decide si incorpora un Country Manager permanente?
+
+| 2026-11-30 | Cleantech / tecnología de eficiencia energética (B2B industrial) | Empresa mediana en crecimiento (20 M€, 55 empleados) | Contrato piloto con grupo industrial francés que exige interlocutor ejecutivo local en 4 meses | Internacionalización / apertura mercado francés |
