@@ -209,3 +209,9 @@ Registrar aquí cada semana el escenario concreto usado en la FAQ, para no repet
 - ¿Puede el interim manager en Francia también actuar como primer director de la filial mientras la empresa decide si incorpora un Country Manager permanente?
 
 | 2026-11-30 | Cleantech / tecnología de eficiencia energética (B2B industrial) | Empresa mediana en crecimiento (20 M€, 55 empleados) | Contrato piloto con grupo industrial francés que exige interlocutor ejecutivo local en 4 meses | Internacionalización / apertura mercado francés |
+| 2026-12-07 | Tecnología B2B / servicios tecnológicos | Empresa mediana con entrada de fondo de capital privado (35 M€, 120 empleados) | Exigencia del inversor de plan estratégico a 3 años con gobierno corporativo antes de cerrar la inversión | Dirección general / profesionalización |
+
+## 2026-12-07 — Director de Estrategia Interino: el Ejecutivo que tu Empresa Necesita para Arrancar 2027 con Claridad
+- Una empresa de tecnología B2B con sede en Madrid, 35 millones de euros de facturación y 120 empleados, ha cerrado la entrada de un fondo de capital privado que exige, como condición para completar la inversión, un plan estratégico a tres años con escenarios de crecimiento, análisis de competencia y un modelo de gobierno corporativo que actualmente no existe. El equipo directivo no ha elaborado nunca un documento de este nivel. ¿Cómo se articularía una misión de director de estrategia interino en ese contexto?
+- ¿Cómo se establece la autoridad del director de estrategia interino cuando hay tensión entre la visión del fundador y las expectativas del nuevo inversor?
+- ¿Qué indicadores permiten evaluar si el mandato del director de estrategia interino ha tenido éxito?

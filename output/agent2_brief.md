@@ -1,115 +1,135 @@
-# SEO Strategy Brief — 2026-11-30
+# SEO Strategy Brief — 2026-12-07
+
+---
 
 ## Tema Seleccionado
-**El Interim Manager para la Expansión en Francia: el ejecutivo que abre el mercado sin esperar a tener una estructura**
+
+**Director de Estrategia interino (CSO): el perfil ejecutivo que lleva la hoja de ruta de empresa al siguiente nivel**
+
+---
 
 ## Justificación Estratégica
-Francia es el primer socio comercial de España. Más de 50.000 millones de euros en intercambios bilaterales anuales, una frontera compartida de 650 kilómetros y una clase empresarial mediana española que, en su mayoría, no tiene presencia directa en el mercado francés. La entrada en Francia requiere un perfil ejecutivo con red de contactos local, conocimiento del tejido empresarial y capacidad para cerrar los primeros contratos, algo que un equipo interno español raramente puede aportar sin años de dedicación. El interim manager como figura de Country Manager o Director de Desarrollo de Negocio a tiempo parcial es exactamente el perfil que permite a la empresa mediana española abordar este salto sin asumir el coste ni el riesgo de una contratación permanente.
 
-Este tema es estratégicamente prioritario porque:
-1. No está cubierto en la historia de artículos de Manager in Motion (el único antecedente es la expansión a Alemania en agosto 2026, con un perfil completamente distinto: empresa agroalimentaria, sin experiencia exportadora, mercado alemán).
-2. Las keywords objetivo tienen muy baja competencia en español, con intención de búsqueda transaccional clara.
-3. La audiencia objetivo (CEOs y directores de desarrollo de negocio de empresas medianas exportadoras) es exactamente el decisor B2B al que Manager in Motion quiere llegar.
-4. El mercado francés de management de transition es el más maduro de Europa continental, lo que actúa como prueba social para empresas españolas que aún no conocen bien el modelo.
+El tema se selecciona por tres razones convergentes:
+
+1. **Hueco de contenido sin cubrir**: Todos los artículos anteriores del repositorio cubren funciones ejecutivas de línea (CEO, CFO, COO, CHRO, CMO, CIO, CRO, CTO, Comercial, Supply Chain). La función de estrategia corporativa no ha sido abordada. Es el ángulo de mayor diferenciación disponible.
+
+2. **Momento del año**: Diciembre es el mes en que las empresas medianas y sus consejos revisan qué capacidades directivas necesitan para ejecutar su plan de 2027. La búsqueda de apoyo estratégico externo se activa en Q4. El artículo captura esa intención en el momento más relevante.
+
+3. **Señal europea confirmada**: Las tendencias en Francia (misiones de transformación en alza), Reino Unido (interim CEO/transformación +80 % interanual) y Alemania (restructuración + IA >40 % mandatos) apuntan a que el interim de alto nivel estratégico ya no es excepcional, sino una práctica de gestión consolidada. España va con retraso: esa brecha es la oportunidad SEO.
+
+**Alineación con ejes temáticos prioritarios**: Dirección general, internacionalización, profesionalización de empresas familiares.
+
+---
 
 ## Audiencia Objetivo
-- **Principal:** CEO / Director General de empresa mediana española (10–200 M€ de facturación) con plan de expansión a Francia en curso o proyectado para 2027
-- **Secundario:** Director de Desarrollo de Negocio o Director Comercial responsable de la estrategia internacional
-- **Terciario:** Inversores de private equity con participadas españolas en hoja de ruta de internacionalización hacia Francia
+
+- CEO y propietarios-directores de empresas medianas (20–200 M€ facturación) que están cerrando el ejercicio y no tienen claro cómo ejecutar su estrategia de crecimiento el próximo año
+- Consejos de administración de empresas familiares que se plantean profesionalizar la función estratégica sin contratar un directivo permanente
+- Partners de fondos de private equity que necesitan implantar una hoja de ruta en sus participadas antes de una nueva ronda o de una desinversión
+- CHROs y directores generales de empresas medianas en proceso de transformación que carecen de capacidad interna para liderar el diseño estratégico
+
+---
 
 ## Intención de Búsqueda
-Mixta: informacional + transaccional. El decisor está en fase de evaluación de opciones para abordar la entrada en Francia y compara entre contratar un Country Manager permanente, establecer una alianza comercial, contratar un agente o recurrir a un interim manager. El artículo debe responder a su pregunta implícita: "¿es el interim manager la opción más rápida y eficiente para abrir mercado en Francia?"
+
+**Mixta: informacional + comercial**
+
+El decisor que busca este término quiere entender qué es un Director de Estrategia interino antes de plantearse contratarlo. La intención es principalmente informacional con un componente comercial implícito: quien busca "director de estrategia interino" ya está considerando la opción.
 
 ---
 
 ## Keywords
 
-**Keyword principal:**
-`interim manager Francia`
+**Keyword principal**: director de estrategia interino
 
-**Keywords secundarias:**
-- `interim management expansión internacional España`
-- `directivo interino internacionalización Francia`
-- `interim management apertura de mercado`
-- `country manager interino España Francia`
-- `interim manager mercado francés`
+**Keywords secundarias**:
+- CSO interino
+- interim manager estrategia corporativa
+- director de estrategia interim management
+- chief strategy officer interino España
 
-**Keywords de cola larga:**
-- `cómo abrir mercado en Francia con un interim manager`
-- `interim manager para expansión comercial en Francia`
-- `contratar directivo interino para entrar en Francia`
-- `ventajas interim management para internacionalización empresas españolas`
-- `interim manager vs country manager permanente Francia`
+**Keywords de cola larga**:
+- cuándo contratar un director de estrategia interino
+- para qué sirve un director de estrategia interino en una empresa mediana
+- diferencia entre director de estrategia y director general
+- director de estrategia interino empresa familiar
+- director de estrategia interino hoja de ruta 2027
 
 ---
 
 ## Metadatos SEO
 
-**Título SEO:**
-Interim Manager para la Expansión en Francia: el Ejecutivo que Abre Mercado sin Esperar
+**Título SEO**: Director de Estrategia Interino: Cuándo y Por Qué tu Empresa Necesita un CSO de Transición
 
-**Meta descripción:**
-Cómo el interim management permite a la empresa mediana española entrar en el mercado francés con un perfil ejecutivo senior, red de contactos y resultados desde el primer trimestre. Sin contratación permanente.
+**Meta descripción**: Un director de estrategia interino permite a la empresa mediana definir y ejecutar su hoja de ruta sin esperar a incorporar un perfil permanente. Descubre cuándo tiene sentido y qué aporta en la práctica.
 
-**Slug URL:**
-`/interim-manager-expansion-mercado-frances`
+**Slug URL**: /director-de-estrategia-interino-cso-interim-management
 
-**H1:**
-Interim Manager para la Expansión en Francia: el Ejecutivo que tu Empresa Necesita al Otro Lado de los Pirineos
+**H1**: Director de Estrategia Interino: el Ejecutivo que tu Empresa Necesita para Arrancar 2027 con Claridad
 
 ---
 
 ## Estructura del Artículo
 
-**Esquema H2 (máximo 3, sin H3):**
+**Esquema H2 (máximo 3, sin H3)**:
 
-1. **Por qué Francia exige un perfil diferente al del resto de mercados europeos**
-   — Las barreras culturales y comerciales del mercado francés (idioma de negocios, centralismo parisino vs. regiones, códigos de relación B2B, importancia del tejido industrial local). Por qué una empresa española sin red propia en Francia tarda entre tres y cinco años en construir una posición comercial real si lo hace sola. El interim manager como atajo ejecutivo.
+1. **Qué hace un Director de Estrategia interino que un consultor de estrategia no puede hacer**
+   - Diferencia entre análisis estratégico (consultor) y ejecución con autoridad directiva (interim CSO)
+   - El interim CSO trabaja dentro de la organización, con reporting al CEO o al consejo, no como proveedor externo
+   - Tres situaciones típicas que activan esta necesidad: empresa en encrucijada estratégica, hoja de ruta aprobada sin capacidad de ejecución interna, entrada de un inversor que exige un plan creíble
 
-2. **Qué hace un interim manager en una misión de entrada en Francia y cómo se estructura el mandato**
-   — El perfil del interim manager para Francia (experiencia en el mercado, red de contactos, bilingüismo de negocios). La estructura típica de una misión: diagnóstico de mercado, primeros contactos comerciales, cierre de los primeros contratos o distribuidores, y plan de transferencia al equipo permanente. Duración habitual: 9 a 18 meses. Modelo fractional vs. dedicación completa.
+2. **Los cinco contextos donde el Director de Estrategia interino genera más retorno**
+   - Post-fusión o adquisición: integrar las agendas estratégicas de dos empresas
+   - Empresa familiar ante cambio generacional: necesita una visión externa antes de formalizar el relevo
+   - Scale-up con inversor: el fundador sabe a dónde quiere ir pero no tiene el lenguaje ni la estructura para transmitirlo al consejo o al inversor
+   - Empresa industrial en reestructuración que necesita redefinir el modelo de negocio, no solo optimizar costes
+   - Inicio de ejercicio: la empresa tiene el presupuesto aprobado pero no tiene el mapa claro de cómo llegar a los objetivos
 
-3. **Cuándo tiene sentido contratar un interim manager para entrar en Francia (y cuándo no)**
-   — Los tres escenarios donde el interim management para Francia aporta más valor: (a) empresa con producto o servicio validado en España que busca el primer cliente francés, (b) empresa con un distribuidor en Francia que quiere dar el salto a estructura propia, (c) empresa participada por PE con mandato de expansión geográfica. Los casos donde no encaja: empresa sin producto adaptado, empresa sin presupuesto de entrada en mercado, empresa que quiere solo probar sin comprometerse con resultados.
+3. **Cómo se articula una misión de Director de Estrategia interino en la práctica**
+   - Fase de diagnóstico (semanas 1–4): análisis de posición competitiva, revisión de la cartera, conversaciones con el equipo directivo y la propiedad
+   - Fase de diseño (semanas 5–10): elaboración del plan estratégico, definición de iniciativas prioritarias, alineación del equipo
+   - Fase de activación y transferencia (semanas 11–16): puesta en marcha de las primeras iniciativas, instalación de los mecanismos de seguimiento, traspaso al equipo interno o al nuevo directivo permanente
 
 ---
 
 ## Oportunidades FAQ
 
-1. **Escenario de proyecto concreto:** Una empresa española de soluciones de eficiencia energética para el sector industrial (cleantech B2B, 18 M€ de facturación, 55 empleados) cierra un contrato piloto con un grupo industrial francés. El contrato exige tener un interlocutor ejecutivo local en Francia en un plazo de cuatro meses. La empresa no tiene presencia en el país, no habla francés a nivel directivo y no tiene presupuesto para contratar un Country Manager a tiempo completo. ¿Cómo se articula una misión de interim management en ese contexto?
-
-2. **Pregunta operativa/decisional:** ¿En qué punto del proceso de expansión debe incorporarse el interim manager: antes de tener el primer cliente francés o cuando ya hay un contrato que justifica la inversión?
-
-3. **Pregunta de transferencia de conocimiento:** Al finalizar la misión, ¿cómo garantiza la empresa que la red de contactos y el posicionamiento comercial construidos por el interim manager no desaparecen con su salida?
+- **Pregunta de proyecto concreto** (obligatoria): empresa mediana en sector financiero o tecnología B2B, ante una fusión o una nueva ronda de inversión, que necesita un CSO interino para preparar el plan estratégico — evitar sectores usados en las últimas 3 semanas (cleantech/internacionalización FR, transformación industrial, RRHH empresa familiar PE).
+- Pregunta sobre gobernanza: ¿Cómo reporta el Director de Estrategia interino cuando hay tensión entre la visión del fundador y la del nuevo inversor?
+- Pregunta sobre transferencia de conocimiento: ¿Cómo garantiza la empresa que el trabajo del CSO interino no desaparece al final de la misión?
 
 ---
 
 ## Recomendaciones de Enlazado Interno
-- Artículo sobre interim management para la internacionalización (agosto 2026, Alemania) — ancla: "expansión a mercados europeos"
-- Artículo sobre director comercial interino (septiembre 2026) — ancla: "liderazgo comercial senior"
-- Artículo sobre fractional interim management (octubre 2026) — ancla: "modelo a tiempo parcial"
+
+- Artículo CEO interino (septiembre 2026): natural desde el párrafo sobre misiones de dirección general
+- Artículo interim manager PMI (octubre 2026): encaje con el contexto post-fusión
+- Artículo fractional interim management (octubre 2026): alternativa cuando el presupuesto no justifica dedicación completa
+- Artículo CHRO interino empresa familiar (noviembre 2026): para el contexto de profesionalización familiar
+
+---
 
 ## Recomendaciones de Enlazado Externo
-- Dato bilateral Spain-France (Cámara de Comercio España-Francia o ICEX): da autoridad sin ser autopromocional
-- France Transition o IIM (Institute of Interim Management): prueba de madurez del modelo en Francia
+
+- Referencia a la tendencia europea de interim estratégico (Heidrick & Struggles, Russam) sin citar las fuentes en el cuerpo del artículo, reservar para sección de fuentes consultadas
+- Una referencia a AIME o Epunto para datos de mercado en España (en fuentes consultadas, no en el cuerpo)
+
+---
 
 ## Recomendación de CTA
-**CTA:** "¿Tu empresa tiene un proyecto de expansión en Francia? Habla con nosotros para identificar el perfil de interim manager que necesitas."
-Variante corta para botón: "Consulta tu proyecto de expansión"
-Tono: directo, sin presión, orientado al proyecto concreto del lector.
+
+**Título**: "¿Tu empresa necesita un Director de Estrategia para arrancar 2027?"
+**Texto**: Manager in Motion conecta a empresas medianas con directivos de estrategia interinos de alto nivel en un plazo de dos semanas. Consulta sin compromiso.
 
 ---
 
 ## Instrucciones para el Redactor
 
-1. El artículo debe hablar al CEO de una empresa mediana que ya ha tomado la decisión de crecer en Francia, no a quien aún no lo ha pensado. No convencer de que Francia es un buen mercado — eso lo saben. Responder a su pregunta real: ¿cómo lo hago con un interim manager?
-
-2. No usar "directivo interino", "gestión interina", "management interino" ni "manager interino" en ningún momento del cuerpo. Usar únicamente "interim manager" e "interim management".
-
-3. Incluir al menos un ejemplo concreto de misión (empresa mediana española, sector industrial o tecnológico B2B, expansión a Francia) para que el lector pueda verse reflejado.
-
-4. No comparar con consultores. No hablar de precio o coste de la misión en el cuerpo del artículo.
-
-5. El tono debe ser de experto que conoce el mercado francés desde dentro, no de vendedor. 90 % valor práctico, 10 % posicionamiento de Manager in Motion al final.
-
-6. Las tres secciones H2 deben fluir como una narrativa: por qué Francia es diferente → qué hace el interim manager allí → cuándo tiene sentido. Esta progresión responde a la intención de búsqueda de principio a fin.
+- El tono debe ser de alto nivel ejecutivo, como si lo escribiera un estratega, no un generalista
+- Evitar la tentación de hacer un artículo "introductorio" genérico sobre estrategia empresarial — el lector ya sabe qué es la estrategia; lo que no sabe es que existe un perfil directivo interino específicamente para eso
+- Cada párrafo debe contener al menos una idea accionable o un criterio de decisión concreto
+- El artículo debe posicionar al CSO interino como una figura de alta especialización, no como un "extra" genérico
+- Integrar "interim manager" e "interim management" al menos 3 veces cada uno, de forma natural
+- No usar ningún equivalente en español de esos términos en el cuerpo del artículo
+- **Escenario de proyecto para FAQ**: sector servicios financieros o tecnología B2B; empresa mediana con entrada de fondo inversor o proceso de fusión; detonante: plan estratégico inexistente o no creíble para el nuevo inversor; eje temático: dirección general / profesionalización

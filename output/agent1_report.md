@@ -1,100 +1,116 @@
-# Informe Semanal de Inteligencia de Mercado — 2026-11-30
+# Informe Semanal de Inteligencia de Mercado — 2026-12-07
+
+---
 
 ## 1. Top 5 Tendencias
 
-**Tendencia 1**
-Tendencia: El sector industrial lidera el interim management europeo — 52,6 % de las misiones en Francia son ya industriales (vs. 45,6 % hace un año). Los TJM de misiones de transformación e industrial alcanzan 1.494 €/día (+6 %).
-País de origen: FR
-Relevancia para el interim management: La industria es el principal motor de demanda. Las misiones de transformation y crisis en planta superan al management relais clásico en valor.
-Decisor objetivo: Directores generales y consejos de empresas industriales medianas, directores de operaciones
-Oportunidad SEO en España: "interim manager industrial", "director de operaciones interino industria", "transformación de planta interim management"
-Ángulo recomendado: El perfil de interim manager industrial como acelerador de cambio en la fábrica española que exporta a Europa
+---
 
-**Tendencia 2**
-Tendencia: Las solicitudes de CEO/Presidente interino en el Reino Unido han crecido un 80 % interanual. La demanda de interim management ligada a transformación representa ya casi un 25 % de todas las solicitudes en UK, con funciones de PMO +37 % interanual.
-País de origen: UK
-Relevancia para el interim management: El interim para roles de primer nivel (CEO, COO, CFO) deja de ser un recurso de emergencia y se convierte en herramienta estratégica de transformación.
-Decisor objetivo: Consejos de administración, comités de inversión de fondos PE, accionistas fundadores
-Oportunidad SEO en España: "CEO interino transformación", "director general interino transformación empresarial", "interim manager primer nivel"
-Ángulo recomendado: La dirección general interina como herramienta de transformación planificada, no solo de emergencia
+**Tendencia 1: El mercado europeo pivota de la urgencia a la transformación estratégica**
 
-**Tendencia 3**
-Tendencia: Alemania ve declinar el sector automoción (de 11,6 % a 7,9 % de misiones) mientras la demanda se desplaza hacia transformación, digitalización e IA. Aparece el sector defensa como nuevo campo de demanda. El mercado alemán se estabiliza en torno a 2.700 M€ y 12.500 interim managers activos, con tasas de utilización que suben de 79 % a 81 %.
-País de origen: DE
-Relevancia para el interim management: La reconversión sectorial en Alemania (de automoción a nuevas industrias) anticipa lo que ocurrirá en España con proveedores de Tier 2 y Tier 3 de la cadena del automóvil.
-Decisor objetivo: Directores de operaciones y propietarios de empresas industriales dependientes del sector automoción
-Oportunidad SEO en España: "interim manager reconversión industrial", "directivo interino cadena suministro automoción", "interim management transición sectorial"
-Ángulo recomendado: El interim manager como herramienta de reconversión en empresas industriales afectadas por la transformación del automóvil
+- País de origen: FR / UK / DE
+- Relevancia para el interim management: En Francia, el 43,6 % de las misiones siguen siendo de tipo management relais, pero las misiones de crisis y de conducción de proyectos ganan peso. En Alemania, reestructuración + transformación IA suponen más del 40 % de los mandatos (DDIM, 2026). En el Reino Unido, la demanda de PMO y funciones de transformación creció un 37 % interanual (Heidrick & Struggles, 2026). El perfil de interim manager ya no se asocia únicamente a emergencias sino a catalizadores de cambio planificado.
+- Decisor objetivo: CEO, Consejo de Administración, fondos PE
+- Oportunidad SEO en España: Búsquedas emergentes sobre "interim manager transformación estratégica", "directivo de transición 2027", "planificación directiva Q1". Las empresas españolas que planifican su agenda para 2027 se hacen esta pregunta ahora.
+- Ángulo recomendado: "Por qué las empresas que inician 2027 con un interim manager en posición ejecutiva clave llegan antes al resultado"
 
-**Tendencia 4**
-Tendencia: En España el modelo a tiempo parcial (fractional) supone ya el 75 % de las misiones. El perfil de CFO interino crece con fuerza: el 12 % de los nuevos CFO nombrados a nivel global en Q1 2026 fueron interinos (vs. 6 % en 2025). El mercado español alcanza madurez y las empresas lo perciben como herramienta estratégica, no solo de emergencia.
-País de origen: ES
-Relevancia para el interim management: La maduración del mercado español y el peso del modelo fractional abren oportunidades en segmentos de empresa mediana que antes no accedían al interim management.
-Decisor objetivo: CEOs de empresas medianas, directores financieros, propietarios de empresas familiares
-Oportunidad SEO en España: "interim manager España madurez mercado", "CFO interino crecimiento", "fractional interim management pyme"
-Ángulo recomendado: Cómo el interim management español ha pasado de herramienta de emergencia a decisión estratégica para la empresa mediana
+---
 
-**Tendencia 5**
-Tendencia: Francia consolida su modelo de management de transition como herramienta de expansión internacional. Las empresas francesas que abren o consolidan mercados en España, Italia o Alemania recurren al interim manager como figura de Country Manager o Director de Desarrollo de Negocio a tiempo parcial. Este flujo es bidireccional: hay demanda creciente de interim managers españoles con experiencia en el mercado francés.
-País de origen: FR / ES
-Relevancia para el interim management: La expansión comercial transfronteriza es uno de los usos más infravalorados del interim management. Francia es el primer socio comercial de España. Las empresas españolas que quieren crecer en Francia necesitan un perfil ejecutivo que conozca el mercado local.
-Decisor objetivo: CEOs y directores de desarrollo de negocio de empresas medianas exportadoras o con vocación exportadora
-Oportunidad SEO en España: "interim manager expansión Francia", "directivo interino apertura mercado francés", "interim management internacionalización Francia"
-Ángulo recomendado: El interim manager como ejecutivo de entrada en el mercado francés para la empresa española que quiere crecer al norte de los Pirineos
+**Tendencia 2: Demanda de CEO interino se dispara — señal de alerta para el consejo de administración**
+
+- País de origen: UK
+- Relevancia para el interim management: Heidrick & Struggles reporta un crecimiento del 80 % interanual en solicitudes de CEO/presidente interino. The London Business Journal habla de un 151 % de incremento en cinco años en el mercado británico. La causa: los consejos prefieren un interino durante la búsqueda del permanente en lugar de dejar el sillón vacío o improvisar con un número 2 sin preparación para ese rol.
+- Decisor objetivo: Consejos de administración, accionistas, socios fundadores
+- Oportunidad SEO en España: El artículo de CEO interino fue publicado en septiembre. Sin embargo, el ángulo del consejo de administración como tomador de decisión no se ha explotado. Búsquedas relevantes: "qué hace un consejo cuando el CEO se va", "CEO interino para consejo de administración".
+- Ángulo recomendado: Reenfoque desde el punto de vista del consejo: protocolo de actuación cuando hay vacante en la dirección general
+
+---
+
+**Tendencia 3: El interim manager con IA emerge como perfil diferencial en España y Portugal**
+
+- País de origen: ES
+- Relevancia para el interim management: Diversas fuentes del sector en España y Portugal señalan el nacimiento de una nueva categoría: el directivo interino que combina experiencia ejecutiva sénior con dominio práctico de herramientas de inteligencia artificial aplicadas a la gestión (automatización de procesos, análisis predictivo, implantación de modelos de IA en operaciones). La oferta de este perfil es escasa; la demanda, creciente.
+- Decisor objetivo: CEO, CTO, COO de empresas medianas en transformación digital
+- Oportunidad SEO en España: Artículo publicado en agosto ("Interim CFO con IA"). Oportunidad de ampliar el concepto a otros perfiles: Director de Operaciones interino con IA, Director Comercial con IA. Búsquedas: "interim manager inteligencia artificial España", "directivo interino transformación IA 2027".
+- Ángulo recomendado: El COO interino con IA: quién es, cuándo se necesita, qué cambia en la empresa al final de la misión
+
+---
+
+**Tendencia 4: El sector industrial en crisis anticipa demanda de restructuración — señal desde Alemania**
+
+- País de origen: DE / FR
+- Relevancia para el interim management: En Alemania, la cuota del sector del automóvil en los mandatos de interim management cayó del 11,6 % al 7,9 % (DDIM, 2026), señal de desaceleración profunda en el sector. En Francia, el sector industrial concentra el 52,6 % de las misiones de management de transition en el S1 2026 (France Transition). España tiene una industria auxiliar del automóvil relevante, especialmente en Cataluña, Aragón, Castilla y León y Andalucía. Esta señal europea anticipa presión sobre los proveedores industriales españoles.
+- Decisor objetivo: Propietarios de empresas industriales medianas, dirección general, equipos de PE
+- Oportunidad SEO en España: Búsquedas sobre "reestructuración industrial España 2027", "interim manager sector automoción España", "directivo para crisis industrial". El artículo de reestructuración industrial fue publicado en julio 2026, pero con foco en turnaround genérico — no en la crisis del automóvil ni en el contexto de Q1 2027.
+- Ángulo recomendado: "Por qué los proveedores industriales españoles deberían actuar ahora: el interim manager como primera línea de respuesta ante la presión de márgenes y la caída de pedidos del sector"
+
+---
+
+**Tendencia 5: Interim management de fin de año — el directivo puente para no perder momentum entre Q4 y Q1**
+
+- País de origen: FR / UK / ES
+- Relevancia para el interim management: En Francia, las misiones de tipo management relais mantienen su peso (43,6 %). En el mercado británico, Russam reporta mandatos de mayor duración y una demanda estable en Q3-Q4 2026. En España, el artículo publicado en noviembre ("Interim management en el cuarto trimestre") cubrió el eje de Q4 crisis/cierre. Falta cubrir el eje contrario: el interim de inicio de año, cuando las empresas quieren arrancar 2027 con una posición ejecutiva reforzada desde enero, no improvisar un relevo en pleno primer trimestre.
+- Decisor objetivo: CEO, CHRO, consejos de administración que planifican a 6-12 meses
+- Oportunidad SEO en España: Búsquedas: "interim manager enero", "directivo interino para 2027", "cómo planificar un relevo directivo para el nuevo año". Oportunidad de posicionamiento estacional muy relevante en diciembre.
+- Ángulo recomendado: El interim manager como solución de inicio de año: por qué planificar el relevo directivo en enero es más rentable que esperar la urgencia
 
 ---
 
 ## 2. Contenido de Competidores / Sector Observado
 
-**Fuente 1**
-Fuente: Servitalent (servitalent.com) — Informe Interim Management in Spain 2026
-Tema: Madurez del mercado español, dominio del modelo fractional (75 % de misiones)
-Idea clave: "Organizations should no longer see this figure as an emergency solution". El interim management en España ha alcanzado plena madurez.
-Oportunidad para Manager in Motion: Redirigir la narrativa del "directivo de emergencia" hacia el "ejecutivo estratégico planificado" con casos reales de transformación planificada. Artículos de thought leadership sobre uso proactivo, no reactivo.
+---
 
-**Fuente 2**
-Fuente: Heidrick & Struggles — "How interim talent is delivering transformation for UK businesses in 2026"
-Tema: Interim para CEO/President +80 % interanual; transformación como driver principal (25 % de solicitudes)
-Idea clave: Las compañías ya no piden un interim solo para cubrir una vacante: lo piden para liderar una transformación que el equipo interno no puede acometer solo.
-Oportunidad para Manager in Motion: Artículo sobre "cuándo el consejo contrata un interim manager no porque tenga una vacante, sino porque tiene un proyecto" — diferenciación frente a proveedores que solo hablan de sustitución.
+**Fuente 1: Baromètre Management de Transition — France Transition / S1 2026**
+- Tema: Estado del mercado de management de transition en Francia en el primer semestre de 2026
+- Idea clave: Caída del 16,8 % del volumen de negocio, pero con señales de fondo positivas: industria crece hasta el 52,6 % de las misiones, TJM (tarifa diaria media) sube un 6 % en misiones no relevo
+- Oportunidad para Manager in Motion: Traducir la caída del mercado francés como señal de madurez y selectividad, no de crisis. En España, la madurez del mercado va con retraso; eso es una ventana de oportunidad para posicionarse antes de que el mercado se consolide.
 
-**Fuente 3**
-Fuente: Russam — "Frontline 17: Turning point for Interim Management" (Septiembre 2026)
-Tema: Punto de inflexión del mercado UK. El 63 % de los interim managers se muestra positivo sobre las perspectivas, el nivel más alto en casi tres años. Finanzas lidera (26 %), seguido de dirección/liderazgo (22 %) y fractional (22 %).
-Idea clave: El mercado interim no está en crisis, está en transición: más selectivo, más orientado al valor, más estratégico.
-Oportunidad para Manager in Motion: Contenido que posicione a Manager in Motion como proveedor selectivo de alto valor, no como bolsa generalista de directivos disponibles.
+**Fuente 2: Heidrick & Struggles — "How interim talent is delivering transformation for UK businesses in 2026"**
+- Tema: Interim management como palanca de transformación en el mercado británico
+- Idea clave: Finanzas es la función más demandada (51 % de solicitudes), demanda de interim CEO creció un 80 % interanual, PMO y funciones de transformación crecen un 37 %
+- Oportunidad para Manager in Motion: Anticipar estas tendencias en el mercado español: artículos sobre interim PMO, interim CSO (Director de Estrategia), interim de transformación estructurada.
 
-**Fuente 4**
-Fuente: DDIM (Dachgesellschaft Deutsches Interim Management) — Marktstudie 2026
-Tema: Volumen del mercado alemán 2.700 M€; 12.500 managers; utilización 81 %; automoción declina, transformación/IA crece.
-Idea clave: El mercado alemán anticipa la evolución del español: mayor especialización, perfil más sénior y tecnológico, misiones más complejas.
-Oportunidad para Manager in Motion: Artículo de benchmark europeo — "lo que el mercado alemán nos enseña sobre el futuro del interim management en España".
+**Fuente 3: DDIM Marktstudie 2026 — Alemania**
+- Tema: Estudio del mercado de interim management en Alemania 2026
+- Idea clave: Estabilidad (utilización 81 %), caída del automóvil (7,9 % de misiones vs 11,6 % año anterior), reestructuración + IA = >40 % de mandatos
+- Oportunidad para Manager in Motion: La crisis del automóvil en Alemania tiene eco directo en proveedores industriales españoles. Artículo específico sobre "qué hace un interim manager en un proveedor industrial presionado por OEM alemán".
+
+**Fuente 4: Epunto / AIME — "EL INTERIM MANAGEMENT EN 2026" (España)**
+- Tema: Panorama del interim management en España 2026
+- Idea clave: Crecimiento de la demanda, edad media del profesional 55,8 años, tarifas medias superiores a 600 €/día, mercado aún por detrás de Francia y Alemania
+- Oportunidad para Manager in Motion: Posicionarse como la firma de referencia para la empresa mediana española que descubre el interim management por primera vez. Artículos educativos y orientados al primer contratante.
+
+**Fuente 5: Russam — "Frontline 17: Turning point for Interim Management" (UK, septiembre 2026)**
+- Tema: Punto de inflexión del mercado interim en el Reino Unido
+- Idea clave: Finanzas es el área más demandada (26 %), liderazgo de consejo el 22 %, mandatos más largos, fractional en auge
+- Oportunidad para Manager in Motion: El fractional interim management fue cubierto en octubre 2026. El fractional a nivel de consejo (consejero independiente interino) no se ha tratado y podría ser un artículo diferencial.
 
 ---
 
 ## 3. Preguntas Frecuentes detectadas en el mercado
 
-1. ¿Puede un interim manager liderar la apertura comercial de una empresa española en el mercado francés?
-2. ¿Cuánto tiempo necesita un interim manager para estar operativo en un mercado extranjero donde la empresa no tiene presencia previa?
-3. ¿Qué perfil necesita un interim manager contratado para abrir mercado en Francia: alguien con red de contactos allí o alguien que conozca bien la empresa?
-4. ¿Puede la empresa española contratar un interim manager basado en Francia para liderar la entrada?
-5. ¿Qué indicadores permiten saber si la misión de expansión internacional con un interim manager ha tenido éxito a los seis meses?
-6. ¿En qué se diferencia el interim manager de un agente comercial o un distribuidor cuando se quiere entrar en Francia?
-7. ¿Cuándo es mejor delegar la expansión a Francia a un interim manager en lugar de incorporar un director de exportación permanente?
-8. ¿Puede el interim manager también gestionar los primeros contratos con clientes franceses mientras la empresa busca una estructura local?
-9. ¿Qué ocurre si la empresa decide no seguir con la expansión a Francia a mitad de la misión?
-10. ¿Cuál es el coste real de una misión de interim management para la apertura del mercado francés frente a contratar un country manager a tiempo completo?
+1. ¿Cuándo es mejor contratar un interim manager: al inicio del año o cuando surge la urgencia?
+2. ¿Puede un interim manager liderar la planificación estratégica de una empresa para el próximo año?
+3. ¿Qué hace exactamente un interim manager de transformación industrial en un proveedor del sector del automóvil?
+4. ¿Qué criterios usa un consejo de administración para elegir un CEO interino?
+5. ¿Puede un interim manager implementar herramientas de IA en la función de operaciones?
+6. ¿Cuánto tiempo dura una misión de interim management en una empresa industrial en proceso de reestructuración?
+7. ¿Cómo se diferencia un Director de Estrategia interino de un consultor de estrategia?
+8. ¿Es el interim management una solución adecuada para empresas que van a incorporar un nuevo inversor en el primer trimestre?
+9. ¿Puede un interim manager preparar a una empresa familiar para su primera auditoría externa antes de una ronda de financiación?
+10. ¿Qué perfiles de interim manager tienen más demanda en España en 2027?
 
 ---
 
 ## 4. Tema Recomendado para Esta Semana
 
-**Tema: El Interim Manager como ejecutivo de entrada en el mercado francés para la empresa española**
+**Tema: El Director de Estrategia interino (CSO) — el perfil ejecutivo que las empresas necesitan para arrancar 2027 con una hoja de ruta clara**
 
 **Justificación estratégica:**
-- Francia es el primer socio comercial de España (más de 50.000 M€ de intercambios bilaterales anuales), pero muchas empresas medianas españolas no tienen presencia directa ni red de contactos allí.
-- La madurez del mercado de management de transition en Francia (el más desarrollado de Europa continental) genera una señal anticipada: el modelo ejecutivo interino para expansión transfronteriza está consolidado al norte de los Pirineos. España tardará en adoptarlo, pero la demanda ya existe.
-- Este tema NO ha sido abordado en ningún artículo previo de Manager in Motion (el artículo de agosto fue sobre expansión a Alemania, con un perfil agroalimentario; este articulo sería un angle distinto: empresa tecnológica o de servicios B2B, mercado francés, perfil country manager interino).
-- Alto potencial de captura de tráfico de búsqueda no saturado: las keywords "interim manager Francia" y "expansión mercado francés interim" tienen muy poca competencia en español.
-- Audiencia ideal: CEO o director general de empresa mediana española exportadora o con vocación de crecimiento internacional; también válido para fondos PE con participadas que tienen hoja de ruta de expansión a Francia.
-- Alineación con ejes temáticos: internacionalización + dirección general.
+
+- Es diciembre de 2026. Las empresas están cerrando el ejercicio y definiendo sus prioridades para 2027. Es el momento del año en que los decisores más se preguntan si tienen la capacidad directiva interna para ejecutar lo que quieren hacer.
+- El CSO (Chief Strategy Officer) interino es un perfil que no ha sido cubierto en ningún artículo del repositorio de Manager in Motion. Todos los artículos previos se centran en funciones ejecutivas de línea (CEO, CFO, COO, CHRO, CMO, CIO, CRO, CTO, Director Comercial, Director de Supply Chain). La función de estrategia corporativa es el hueco evidente.
+- La tendencia europea confirma el desplazamiento del interim de emergencia al interim de transformación planificada. Un Director de Estrategia interino es la expresión más pura de ese nuevo paradigma.
+- El eje temático encaja con "dirección general" e "internacionalización" (dos de los ejes prioritarios de Manager in Motion), ya que la planificación estratégica afecta a decisiones de expansión, diversificación y estructura corporativa.
+- Oportunidad SEO clara: La keyword "director de estrategia interino" tiene prácticamente cero competencia directa en español. Es un término emergente con alto potencial de posicionamiento.
+- La audiencia es exactamente el perfil objetivo de Manager in Motion: CEO, miembros del consejo de administración, fondos de private equity que planifican la hoja de ruta de sus participadas para el próximo ciclo.
